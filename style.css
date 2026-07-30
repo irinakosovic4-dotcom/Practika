@@ -57,4 +57,25 @@
 .hero__subtitle {
   font-family: sans-serif;
   color: gray;
+  margin-bottom: 20px;
+}
+
+.film__trailer-btn {
+  display: block;
+  margin-top: auto;
+  max-width: 100px;
+  aspect-ratio: 1/1;
+  border: none;
+  background-color: black;
+}
+
+.film__trailer-btn svg {
+  display: block;
+  fill: red;
+  transition: fill 0.3s ease-out;
+}
+
+.film__trailer-btn:hover svg {
+  display: block;
+  fill: yellow;
 }
